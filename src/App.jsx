@@ -32,7 +32,7 @@ function App() {
       <div style={{ width: '250px', flexShrink: 0 }}>
         <Sidebar
           activeFilter={activeFilter}
-          setActiveFilter={(filter) => { setActiveFilter(filter); setFilterTags([]); }} // Reset tags when switching sections? Maybe better UX.
+          setActiveFilter={(filter) => { setActiveFilter(filter); setFilterTags([]); }} 
           setShowAddSection={setShowAddSection}
         />
       </div>
